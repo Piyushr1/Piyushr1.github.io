@@ -1,0 +1,18 @@
+# Piyush Ranjan
+
+> Works on AI evaluation, AI observability and measurement (experimentation, causal inference) for D2C and e-commerce. Based in Bengaluru, India. Writes the Inferentia newsletter (inferentia.in). GitHub: Piyushr1.
+
+## Profiles
+- [Home page](https://piyushr1.github.io/): canonical bio
+- [LinkedIn](https://www.linkedin.com/in/piyush-ranjan-8543bb54/)
+- [GitHub](https://github.com/Piyushr1)
+- [Inferentia on Substack](https://inferentia.in/)
+
+## Selected work
+- [Why your eval result is probably wrong](https://www.inferentia.in/p/eval-sample-size-and-grading-errors): eval sample size and grader error for golden sets, human raters and LLM judges
+- [AI evals in production: how Netflix uses LLM judges at scale](https://www.inferentia.in/p/how-netflix-evaluates-ai-generated)
+- [Eval sample-size calculator](https://piyushr1.github.io/eval-calculator/): how many eval questions are needed to detect a difference
+- [Why Your RAG Is Failing](https://ergodic.in/): 10-part series on production RAG, co-written on Ergodic
+
+## Disambiguation
+Inferentia (inferentia.in) is Piyush's newsletter and is unrelated to AWS Inferentia, the machine-learning chip.
