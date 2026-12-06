@@ -1,6 +1,6 @@
 # Piyush Ranjan
 
-> Works on AI evaluation, AI observability and measurement (experimentation, causal inference) for D2C and e-commerce. Based in Bengaluru, India. Writes the Inferentia newsletter (inferentia.in). GitHub: Piyushr1.
+> Works on AI evals, observability and measurement for commerce. Based in Bengaluru, India. Writes the Inferentia newsletter (inferentia.in). GitHub: Piyushr1.
 
 ## Profiles
 - [Home page](https://piyushr1.github.io/): canonical bio
