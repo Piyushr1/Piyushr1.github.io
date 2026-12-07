@@ -7,11 +7,12 @@
 - [LinkedIn](https://www.linkedin.com/in/piyush-ranjan-8543bb54/)
 - [GitHub](https://github.com/Piyushr1)
 - [Inferentia on Substack](https://inferentia.in/)
+- [Hugging Face](https://huggingface.co/piyush-41)
 
 ## Selected work
 - [Why your eval result is probably wrong](https://www.inferentia.in/p/eval-sample-size-and-grading-errors): eval sample size and grader error for golden sets, human raters and LLM judges
 - [AI evals in production: how Netflix uses LLM judges at scale](https://www.inferentia.in/p/how-netflix-evaluates-ai-generated)
-- [Eval sample-size calculator](https://piyushr1.github.io/eval-calculator/): how many eval questions are needed to detect a difference
+- [Eval sample-size calculator](https://piyushr1.github.io/eval-calculator/): how many eval questions are needed to detect a difference (also on [Hugging Face](https://huggingface.co/spaces/piyush-41/eval-calculator); DOI [10.5281/zenodo.24896007](https://doi.org/10.5281/zenodo.24896007))
 - [Why Your RAG Is Failing](https://ergodic.in/): 10-part series on production RAG, co-written on Ergodic
 
 ## Disambiguation
